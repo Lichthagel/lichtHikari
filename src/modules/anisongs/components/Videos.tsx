@@ -16,7 +16,7 @@ type Props = {
 
 const handleVolumeChange = (event: Event) => {
   const target = event.target as HTMLVideoElement;
-  localStorage.setItem("lichtSongsVolume", target.volume.toString());
+  localStorage.setItem("lichtSongsVolume", String(target.volume));
 };
 
 const [activeVideo, setActiveVideo] = createSignal<Video | undefined>();
