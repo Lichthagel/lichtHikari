@@ -9,9 +9,7 @@ export default defineConfig({
     solid(),
     monkey({
       entry: "src/index.user.ts",
-      build: {
-        fileName: "lichtHikari.user.js",
-      },
+      scriptFile: "lichtHikari.user.js",
       userscript: {
         name: "lichtHikari",
         namespace: `Lichthagel/lichtHikari`,
